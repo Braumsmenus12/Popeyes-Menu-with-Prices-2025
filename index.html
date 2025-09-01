@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Popeyes Menu with Prices 2025 – Updated Guide</title>
+  <meta name="description" content="Discover the latest Popeyes menu with prices for 2025. See combos, sandwiches, seafood, sides, desserts, and beverages in a clean, mobile-first layout." />
+  <style>
+    :root{
+      --bg: #0f1222;            /* deep navy */
+      --card: #171a2f;          /* slightly lighter */
+      --text: #edf1ff;          /* soft white */
+      --muted: #c5c9ff;         /* muted lavender */
+      --brand: #ff6a00;         /* warm orange */
+      --brand-2: #ffb700;       /* accent */
+      --ring: rgba(255, 183, 0, 0.45);
+      --border: rgba(255,255,255,0.08);
+      --success: #22c55e;
+      --warning: #f59e0b;
+    }
+
+    @media (prefers-color-scheme: light){
+      :root{
+        --bg: #f7f8fc;
+        --card: #ffffff;
+        --text: #101224;
+        --muted: #53587a;
+        --brand: #e85a00;
+        --brand-2: #c2410c;
+        --ring: rgba(232, 90, 0, 0.35);
+        --border: rgba(16,18,36,0.08);
+      }
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial; background:linear-gradient(180deg, var(--bg), #0b0e1b); color:var(--text)}
+
+    .container{max-width:1100px;margin-inline:auto;padding:24px}
+
+    /* Top nav */
+    .topbar{position:sticky; top:0; backdrop-filter:saturate(180%) blur(8px); background:color-mix(in hsl, var(--bg) 80%, transparent); border-bottom:1px solid var(--border); z-index:50}
+    .topbar-inner{display:flex; align-items:center; gap:16px; padding:12px 24px}
+    .logo{display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.3px}
+    .logo-badge{width:32px; height:32px; border-radius:10px; background:conic-gradient(from 210deg, var(--brand), var(--brand-2)); display:grid; place-items:center; box-shadow:0 6px 18px rgba(0,0,0,.2)}
+
+    /* Hero */
+    .hero{display:grid; grid-template-columns:1.1fr .9fr; gap:28px; align-items:center; padding:28px; border:1px solid var(--border); border-radius:22px; background:radial-gradient(1200px 600px at 10% -20%, color-mix(in hsl, var(--brand) 6%, transparent), transparent 60%), var(--card); box-shadow:0 10px 30px rgba(0,0,0,.15)}
+    .hero h1{font-size:clamp(1.8rem, 3.4vw, 2.6rem); line-height:1.2; margin:0 0 8px}
+    .hero p{color:var(--muted); margin:0 0 14px; font-size:1.02rem}
+    .hero .meta{display:flex; gap:12px; flex-wrap:wrap; font-size:.9rem; color:var(--muted)}
+    .pill{display:inline-flex; align-items:center; gap:8px; padding:.5rem .75rem; background:color-mix(in hsl, var(--brand) 14%, var(--card)); border:1px solid var(--border); border-radius:999px}
+    .cta-wrap{display:flex; gap:12px; flex-wrap:wrap; margin-top:10px}
+    .btn{display:inline-flex; align-items:center; gap:10px; padding:.72rem 1rem; border-radius:12px; border:1px solid var(--border); background:linear-gradient(180deg, color-mix(in hsl, var(--brand) 10%, var(--card)), var(--card)); color:var(--text); text-decoration:none; font-weight:650; box-shadow:0 6px 16px rgba(0,0,0,.15)}
+    .btn:hover{outline:3px solid var(--ring); outline-offset:2px}
+
+    .hero img{width:100%; height:auto; border-radius:18px; border:1px solid var(--border); box-shadow:0 10px 26px rgba(0,0,0,.2)}
+
+    /* Content */
+    .grid{display:grid; grid-template-columns:repeat(12, 1fr); gap:24px; margin-top:28px}
+    .sidebar{grid-column:span 4; position:sticky; top:78px; align-self:start}
+    .content{grid-column:span 8}
+
+    @media (max-width: 960px){
+      .hero{grid-template-columns:1fr}
+      .sidebar{grid-column:1 / -1; order:-1}
+      .content{grid-column:1 / -1}
+    }
+
+    .toc{padding:14px; border-radius:16px; border:1px solid var(--border); background:linear-gradient(180deg, color-mix(in hsl, var(--brand) 8%, var(--card)), var(--card))}
+    .toc h3{margin:6px 10px 8px; font-size:1rem; letter-spacing:.2px}
+    .toc ul{margin:0; padding:6px 8px 10px 22px; display:grid; gap:8px}
+    .toc a{color:var(--muted); text-decoration:none}
+    .toc a:hover{color:var(--text)}
+
+    .section{padding:18px 20px; border-radius:18px; border:1px solid var(--border); background:var(--card); margin-bottom:18px}
+    .section h2{margin:.2rem 0 1rem; font-size:1.4rem}
+    .desc{color:var(--muted); margin:.3rem 0 1rem}
+
+    /* Price list */
+    .items{display:grid; grid-template-columns:repeat(2, 1fr); gap:12px}
+    @media (max-width:700px){.items{grid-template-columns:1fr}}
+
+    .item{display:flex; justify-content:space-between; align-items:center; gap:16px; padding:.9rem 1rem; border:1px dashed var(--border); border-radius:14px; background:linear-gradient(180deg, color-mix(in hsl, var(--brand) 6%, var(--card)), var(--card))}
+    .name{font-weight:600}
+    .price{font-variant-numeric:tabular-nums; font-weight:700}
+
+    .note{display:flex; align-items:flex-start; gap:10px; padding:12px 14px; border-radius:14px; border:1px solid var(--border); background:linear-gradient(180deg, color-mix(in hsl, var(--warning) 12%, var(--card)), var(--card)); color:var(--text)}
+
+    footer{margin:32px 0 10px; color:var(--muted); font-size:.92rem}
+
+    /* Skip & back-to-top */
+    .skip{position:absolute; left:-9999px}
+    .skip:focus{left:10px; top:10px; background:var(--brand); color:white; padding:8px 12px; border-radius:8px}
+    .backtop{position:fixed; right:16px; bottom:18px; display:none; padding:.7rem .9rem; border-radius:999px; border:1px solid var(--border); background:var(--card); text-decoration:none; color:var(--text); box-shadow:0 12px 24px rgba(0,0,0,.2)}
+    .backtop.show{display:inline-flex}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner container">
+      <div class="logo" aria-label="Site logo">
+        <div class="logo-badge" aria-hidden="true">??</div>
+        <span>Popeyes Menu • 2025</span>
+      </div>
+      <div style="margin-left:auto; display:flex; gap:10px">
+        <a class="btn" href="https://popeyessmenu.com/" target="_blank" rel="noopener">View full <strong>popeyes menu</strong></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <h1 id="title">Popeyes Menu with Prices 2025 – Updated Guide</h1>
+        <p>Craving bold Cajun flavors? Use this fresh 2025 pricing guide to plan your next order—combos, sandwiches, seafood, sides, desserts, and drinks—organized for fast scanning.</p>
+        <div class="meta">
+          <span class="pill" title="Year">?? 2025</span>
+          <span class="pill" title="Pricing">?? Live-style pricing (may vary)</span>
+          <span class="pill" title="Format">?? Quick-glance layout</span>
+        </div>
+        <div class="cta-wrap">
+          <a class="btn" href="#combos">See Combos</a>
+          <a class="btn" href="#sandwiches">Sandwiches</a>
+          <a class="btn" href="#seafood">Seafood</a>
+          <a class="btn" href="#sides">Sides & Biscuits</a>
+          <a class="btn" href="#desserts">Desserts & Drinks</a>
+        </div>
+      </div>
+      <div>
+        <img src="https://popeyessmenu.com/wp-content/uploads/2025/09/Untitled-design-6.webp" alt="Popeyes crispy chicken and sides with refreshing lemonade" loading="lazy" width="800" height="560" />
+      </div>
+    </section>
+
+    <div class="grid">
+      <!-- Sidebar TOC -->
+      <aside class="sidebar" aria-label="Table of contents">
+        <nav class="toc">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#combos">Chicken Combos</a></li>
+            <li><a href="#sandwiches">Sandwiches</a></li>
+            <li><a href="#seafood">Seafood</a></li>
+            <li><a href="#sides">Sides & Biscuits</a></li>
+            <li><a href="#desserts">Desserts & Beverages</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Main content sections -->
+      <div class="content">
+        <section id="intro" class="section" aria-labelledby="intro-h">
+          <h2 id="intro-h">About This 2025 Guide</h2>
+          <p class="desc">Popeyes remains a go-to for crispy chicken, Louisiana-inspired sides, and generous family bundles. Below you’ll find the most-ordered items with friendly, scannable pricing.
+            For a deeper dive into limited-time offers and regional specials, explore the full <a href="https://popeyessmenu.com/" target="_blank" rel="noopener">popeyes menu</a>.
+          </p>
+        </section>
+
+        <section id="combos" class="section" aria-labelledby="combos-h">
+          <h2 id="combos-h">Popular Chicken Combos</h2>
+          <p class="desc">Combos include a side, a biscuit, and a drink unless noted.</p>
+          <div class="items" role="list">
+            <div class="item" role="listitem"><span class="name">2 Pc Signature Chicken Combo</span><span class="price">$7.99</span></div>
+            <div class="item" role="listitem"><span class="name">3 Pc Signature Chicken Combo</span><span class="price">$9.59</span></div>
+            <div class="item" role="listitem"><span class="name">4 Pc Signature Chicken Combo</span><span class="price">$11.29</span></div>
+            <div class="item" role="listitem"><span class="name">5 Pc Tenders Combo</span><span class="price">$10.49</span></div>
+            <div class="item" role="listitem"><span class="name">8 Pc Chicken Family Meal</span><span class="price">$24.99</span></div>
+          </div>
+        </section>
+
+        <section id="sandwiches" class="section" aria-labelledby="sandwiches-h">
+          <h2 id="sandwiches-h">Sandwiches & Burgers</h2>
+          <p class="desc">The viral classic still leads the pack—pick spicy, classic, or blackened.</p>
+          <div class="items" role="list">
+            <div class="item" role="listitem"><span class="name">Classic Chicken Sandwich</span><span class="price">$5.99</span></div>
+            <div class="item" role="listitem"><span class="name">Spicy Chicken Sandwich</span><span class="price">$6.19</span></div>
+            <div class="item" role="listitem"><span class="name">Blackened Chicken Sandwich</span><span class="price">$6.49</span></div>
+            <div class="item" role="listitem"><span class="name">Classic Sandwich Combo</span><span class="price">$8.99</span></div>
+            <div class="item" role="listitem"><span class="name">Spicy Sandwich Combo</span><span class="price">$9.29</span></div>
+          </div>
+        </section>
+
+        <section id="seafood" class="section" aria-labelledby="seafood-h">
+          <h2 id="seafood-h">Seafood Favorites</h2>
+          <p class="desc">Crispy, golden-fried seafood with Popeyes Cajun flair.</p>
+          <div class="items" role="list">
+            <div class="item" role="listitem"><span class="name">¼ lb Popcorn Shrimp Combo</span><span class="price">$7.99</span></div>
+            <div class="item" role="listitem"><span class="name">Shrimp Tackle Box</span><span class="price">$6.49</span></div>
+            <div class="item" role="listitem"><span class="name">Cajun Fish Sandwich</span><span class="price">$5.79</span></div>
+          </div>
+        </section>
+
+        <section id="sides" class="section" aria-labelledby="sides-h">
+          <h2 id="sides-h">Sides & Biscuits</h2>
+          <p class="desc">Round out your meal with these Louisiana-style sides.</p>
+          <div class="items" role="list">
+            <div class="item" role="listitem"><span class="name">Biscuit (1 Pc)</span><span class="price">$1.19</span></div>
+            <div class="item" role="listitem"><span class="name">Cajun Fries (Regular)</span><span class="price">$2.99</span></div>
+            <div class="item" role="listitem"><span class="name">Mashed Potatoes with Cajun Gravy (Regular)</span><span class="price">$3.29</span></div>
+            <div class="item" role="listitem"><span class="name">Red Beans & Rice (Regular)</span><span class="price">$3.49</span></div>
+            <div class="item" role="listitem"><span class="name">Coleslaw (Regular)</span><span class="price">$2.99</span></div>
+          </div>
+        </section>
+
+        <section id="desserts" class="section" aria-labelledby="desserts-h">
+          <h2 id="desserts-h">Desserts & Beverages</h2>
+          <p class="desc">Save room for something sweet—or something sippable.</p>
+          <div class="items" role="list">
+            <div class="item" role="listitem"><span class="name">Cinnamon Apple Pie</span><span class="price">$1.99</span></div>
+            <div class="item" role="listitem"><span class="name">Strawberry Cheesecake Cup</span><span class="price">$2.79</span></div>
+            <div class="item" role="listitem"><span class="name">Soft Drink (Medium)</span><span class="price">$2.59</span></div>
+            <div class="item" role="listitem"><span class="name">Premium Lemonade</span><span class="price">$3.49</span></div>
+          </div>
+        </section>
+
+        <div class="note" role="note" aria-label="Pricing note">
+          <span>??</span>
+          <div><strong>Heads up:</strong> Prices can vary by region, taxes, and ongoing promotions. Use this as a quick reference and confirm at your local restaurant.
+          </div>
+        </div>
+
+        <footer>
+          © 2025 • Popeyes Menu Overview • Built for fast scanning & mobile-first UX.
+        </footer>
+      </div>
+    </div>
+  </main>
+
+  <a href="#" class="backtop" aria-label="Back to top">?</a>
+
+  <script>
+    // Back-to-top button visibility
+    const bt = document.querySelector('.backtop');
+    const onScroll = () => bt.classList.toggle('show', window.scrollY > 600);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  </script>
+</body>
+</html>
